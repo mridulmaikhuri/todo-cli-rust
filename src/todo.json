@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "task": "meditate",
+    "date": "2026-05-30",
+    "completed": true
+  },
+  {
+    "id": 2,
+    "task": "run",
+    "date": null,
+    "completed": true
+  },
+  {
+    "id": 3,
+    "task": "study",
+    "date": null,
+    "completed": false
+  }
+]
