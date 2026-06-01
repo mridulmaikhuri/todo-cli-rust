@@ -16,5 +16,11 @@
     "task": "study",
     "date": null,
     "completed": false
+  },
+  {
+    "id": 4,
+    "task": "workout",
+    "date": null,
+    "completed": false
   }
 ]
